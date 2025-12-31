@@ -1,0 +1,17 @@
+running develop
+running egg_info
+writing perception_lab.egg-info/PKG-INFO
+writing dependency_links to perception_lab.egg-info/dependency_links.txt
+writing entry points to perception_lab.egg-info/entry_points.txt
+writing requirements to perception_lab.egg-info/requires.txt
+writing top-level names to perception_lab.egg-info/top_level.txt
+reading manifest file 'perception_lab.egg-info/SOURCES.txt'
+writing manifest file 'perception_lab.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/beckydlb/Desktop/Robotic/install/perception_lab/lib/python3.12/site-packages/perception-lab.egg-link (link to .)
+Installing maskrcnn_segmenter script to /home/beckydlb/Desktop/Robotic/install/perception_lab/lib/perception_lab
+Installing sensor_preprocessor script to /home/beckydlb/Desktop/Robotic/install/perception_lab/lib/perception_lab
+Installing yolo_detector script to /home/beckydlb/Desktop/Robotic/install/perception_lab/lib/perception_lab
+
+Installed /home/beckydlb/Desktop/Robotic/build/perception_lab
+running symlink_data

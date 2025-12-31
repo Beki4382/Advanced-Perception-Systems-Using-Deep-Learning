@@ -1,0 +1,4 @@
+[console_scripts]
+maskrcnn_segmenter = perception_lab.maskrcnn_segmenter:main
+sensor_preprocessor = perception_lab.sensor_preprocessor:main
+yolo_detector = perception_lab.yolo_detector:main

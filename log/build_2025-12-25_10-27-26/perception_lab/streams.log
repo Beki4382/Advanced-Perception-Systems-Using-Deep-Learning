@@ -1,0 +1,19 @@
+[0.768s] Invoking command in '/home/beckydlb/Desktop/Robotic/build/perception_lab': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/beckydlb/Desktop/Robotic/build/perception_lab/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/beckydlb/Desktop/Robotic/install/perception_lab/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/beckydlb/Desktop/Robotic/build/perception_lab/build --no-deps symlink_data
+[0.959s] running develop
+[1.031s] running egg_info
+[1.037s] writing perception_lab.egg-info/PKG-INFO
+[1.038s] writing dependency_links to perception_lab.egg-info/dependency_links.txt
+[1.038s] writing entry points to perception_lab.egg-info/entry_points.txt
+[1.038s] writing requirements to perception_lab.egg-info/requires.txt
+[1.038s] writing top-level names to perception_lab.egg-info/top_level.txt
+[1.053s] reading manifest file 'perception_lab.egg-info/SOURCES.txt'
+[1.053s] writing manifest file 'perception_lab.egg-info/SOURCES.txt'
+[1.065s] running build_ext
+[1.067s] Creating /home/beckydlb/Desktop/Robotic/install/perception_lab/lib/python3.12/site-packages/perception-lab.egg-link (link to .)
+[1.067s] Installing maskrcnn_segmenter script to /home/beckydlb/Desktop/Robotic/install/perception_lab/lib/perception_lab
+[1.067s] Installing sensor_preprocessor script to /home/beckydlb/Desktop/Robotic/install/perception_lab/lib/perception_lab
+[1.067s] Installing yolo_detector script to /home/beckydlb/Desktop/Robotic/install/perception_lab/lib/perception_lab
+[1.067s] 
+[1.067s] Installed /home/beckydlb/Desktop/Robotic/build/perception_lab
+[1.067s] running symlink_data
+[1.086s] Invoked command in '/home/beckydlb/Desktop/Robotic/build/perception_lab' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/beckydlb/Desktop/Robotic/build/perception_lab/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/beckydlb/Desktop/Robotic/install/perception_lab/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/beckydlb/Desktop/Robotic/build/perception_lab/build --no-deps symlink_data

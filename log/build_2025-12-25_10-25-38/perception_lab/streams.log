@@ -1,0 +1,36 @@
+[0.699s] Invoking command in '/home/beckydlb/Desktop/Robotic/build/perception_lab': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/beckydlb/Desktop/Robotic/build/perception_lab/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/beckydlb/Desktop/Robotic/install/perception_lab/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/beckydlb/Desktop/Robotic/build/perception_lab/build --no-deps symlink_data
+[0.894s] running develop
+[0.965s] running egg_info
+[0.966s] creating perception_lab.egg-info
+[0.972s] writing perception_lab.egg-info/PKG-INFO
+[0.972s] writing dependency_links to perception_lab.egg-info/dependency_links.txt
+[0.973s] writing entry points to perception_lab.egg-info/entry_points.txt
+[0.973s] writing requirements to perception_lab.egg-info/requires.txt
+[0.973s] writing top-level names to perception_lab.egg-info/top_level.txt
+[0.973s] writing manifest file 'perception_lab.egg-info/SOURCES.txt'
+[0.988s] reading manifest file 'perception_lab.egg-info/SOURCES.txt'
+[0.989s] writing manifest file 'perception_lab.egg-info/SOURCES.txt'
+[1.002s] running build_ext
+[1.004s] Creating /home/beckydlb/Desktop/Robotic/install/perception_lab/lib/python3.12/site-packages/perception-lab.egg-link (link to .)
+[1.004s] Installing maskrcnn_segmenter script to /home/beckydlb/Desktop/Robotic/install/perception_lab/lib/perception_lab
+[1.004s] Installing sensor_preprocessor script to /home/beckydlb/Desktop/Robotic/install/perception_lab/lib/perception_lab
+[1.004s] Installing yolo_detector script to /home/beckydlb/Desktop/Robotic/install/perception_lab/lib/perception_lab
+[1.004s] 
+[1.004s] Installed /home/beckydlb/Desktop/Robotic/build/perception_lab
+[1.004s] running symlink_data
+[1.004s] creating /home/beckydlb/Desktop/Robotic/install/perception_lab/share/ament_index
+[1.004s] creating /home/beckydlb/Desktop/Robotic/install/perception_lab/share/ament_index/resource_index
+[1.004s] creating /home/beckydlb/Desktop/Robotic/install/perception_lab/share/ament_index/resource_index/packages
+[1.004s] symbolically linking /home/beckydlb/Desktop/Robotic/build/perception_lab/resource/perception_lab -> /home/beckydlb/Desktop/Robotic/install/perception_lab/share/ament_index/resource_index/packages
+[1.004s] symbolically linking /home/beckydlb/Desktop/Robotic/build/perception_lab/package.xml -> /home/beckydlb/Desktop/Robotic/install/perception_lab/share/perception_lab
+[1.004s] creating /home/beckydlb/Desktop/Robotic/install/perception_lab/share/perception_lab/launch
+[1.004s] symbolically linking /home/beckydlb/Desktop/Robotic/build/perception_lab/launch/rviz_only.launch.py -> /home/beckydlb/Desktop/Robotic/install/perception_lab/share/perception_lab/launch
+[1.004s] symbolically linking /home/beckydlb/Desktop/Robotic/build/perception_lab/launch/perception_lab.launch.py -> /home/beckydlb/Desktop/Robotic/install/perception_lab/share/perception_lab/launch
+[1.004s] symbolically linking /home/beckydlb/Desktop/Robotic/build/perception_lab/launch/gazebo_only.launch.py -> /home/beckydlb/Desktop/Robotic/install/perception_lab/share/perception_lab/launch
+[1.004s] creating /home/beckydlb/Desktop/Robotic/install/perception_lab/share/perception_lab/worlds
+[1.004s] symbolically linking /home/beckydlb/Desktop/Robotic/build/perception_lab/worlds/perception_world.sdf -> /home/beckydlb/Desktop/Robotic/install/perception_lab/share/perception_lab/worlds
+[1.004s] creating /home/beckydlb/Desktop/Robotic/install/perception_lab/share/perception_lab/rviz
+[1.004s] symbolically linking /home/beckydlb/Desktop/Robotic/build/perception_lab/rviz/perception.rviz -> /home/beckydlb/Desktop/Robotic/install/perception_lab/share/perception_lab/rviz
+[1.004s] creating /home/beckydlb/Desktop/Robotic/install/perception_lab/share/perception_lab/config
+[1.004s] symbolically linking /home/beckydlb/Desktop/Robotic/build/perception_lab/config/bridge_config.yaml -> /home/beckydlb/Desktop/Robotic/install/perception_lab/share/perception_lab/config
+[1.026s] Invoked command in '/home/beckydlb/Desktop/Robotic/build/perception_lab' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/beckydlb/Desktop/Robotic/build/perception_lab/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/beckydlb/Desktop/Robotic/install/perception_lab/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/beckydlb/Desktop/Robotic/build/perception_lab/build --no-deps symlink_data
